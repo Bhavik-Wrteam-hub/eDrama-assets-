@@ -7,8 +7,9 @@ Images from the eDrama presentation (Figma), ready to link from a presentation o
 - `overview/`: the same slides as web-optimised JPG (1848 px wide, 14 MB in all, against 74 MB of PNG), for the product
   overview page on CodeCanyon and the WRTeam marketplace. Slides 68 (feedback, with a 5-star score) and 69 (licence
   comparison) are left out of it: a marketplace page can't show a score the item hasn't earned, and each marketplace
-  states its own licence terms. Link them through jsDelivr, for example
-  `https://cdn.jsdelivr.net/gh/Bhavik-Wrteam-hub/eDrama-assets-@main/overview/01-hero.jpg`.
+  states its own licence terms. Link them by their raw link, for example
+  `https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/overview/01-hero.jpg`. Not through jsDelivr:
+  it refuses repositories over 50 MB, and this one is larger, so its links fail with 403.
 
 Use an image by its raw link, for example:
 
