@@ -10,6 +10,11 @@ Images from the eDrama presentation (Figma), ready to link from a presentation o
   states its own licence terms. Link them by their raw link, for example
   `https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/overview/01-hero.jpg`. Not through jsDelivr:
   it refuses repositories over 50 MB, and this one is larger, so its links fail with 403.
+- `header/`: the top of that overview page, as PNG strips: `links-1` to `links-4` (Get Support, Documentation,
+  Pre-Sales Questions, Hire Us) and `demos-1` to `demos-5` (QR codes for the Android app, iOS app, website, Admin Panel
+  and Creator Portal demos). Each row was drawn as one banner the width of a slide and cut into equal strips, so set
+  them side by side at `width="25%"` and `width="20%"`, one link per strip, with nothing between the tags. They are
+  rendered by `marketplace-release/src/overview-header.mjs`; a QR code changes only through `src/demo-links.json`.
 
 Use an image by its raw link, for example:
 
