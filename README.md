@@ -4,6 +4,11 @@ Images from the eDrama presentation (Figma), ready to link from a presentation o
 
 - `slides/`: every slide of the deck, in order, as PNG (1848 px wide).
 - `screens/`: the product screenshots placed on those slides (app, Admin Panel, Creator Portal, website, AI Studio, laptops).
+- `overview/`: the same slides as web-optimised JPG (1848 px wide, 14 MB in all, against 74 MB of PNG), for the product
+  overview page on CodeCanyon and the WRTeam marketplace. Slides 68 (feedback, with a 5-star score) and 69 (licence
+  comparison) are left out of it: a marketplace page can't show a score the item hasn't earned, and each marketplace
+  states its own licence terms. Link them through jsDelivr, for example
+  `https://cdn.jsdelivr.net/gh/Bhavik-Wrteam-hub/eDrama-assets-@main/overview/01-hero.jpg`.
 
 Use an image by its raw link, for example:
 
