@@ -12,10 +12,12 @@ Images from the eDrama presentation (Figma), ready to link from a presentation o
   `https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/overview/01-hero.jpg`. Not through jsDelivr:
   it refuses repositories over 50 MB, and this one is larger, so its links fail with 403.
 - `header/`: the top of that overview page, as PNG strips: `links-1` to `links-4` (Get Support, Documentation,
-  Pre-Sales Questions, Hire Us) and `demos-1` to `demos-5` (QR codes for the Android app, iOS app, website, Admin Panel
-  and Creator Portal demos). Each row was drawn as one banner the width of a slide and cut into equal strips, so set
-  them side by side at `width="25%"` and `width="20%"`, one link per strip, with nothing between the tags. They are
-  rendered by `marketplace-release/src/overview-header.mjs`; a QR code changes only through `src/demo-links.json`.
+  Pre-Sales Questions, Hire Us) and the demo QR codes, each with its address printed under it: `qr-android`, `qr-ios`,
+  `qr-website`, `qr-admin` and `qr-creator`, five in one line. Each row was drawn as one banner the width of a slide and
+  cut into equal strips, so set them side by side at `width="25%"` (links) and `width="20%"` (QR codes), one link per
+  strip, with nothing between the tags. `demos-1` to `demos-5` are the earlier QR strips, without the address, kept for
+  pages that already use them. All of them are rendered by `marketplace-release/src/overview-header.mjs`; a QR code
+  changes only through `src/demo-links.json`.
 
 Use an image by its raw link, for example:
 
