@@ -5,10 +5,12 @@ Images from the eDrama presentation (Figma), ready to link from a presentation o
 - `slides/`: every slide of the deck, in order, as PNG (1848 px wide).
 - `screens/`: the product screenshots placed on those slides (app, Admin Panel, Creator Portal, website, AI Studio, laptops).
 - `main-image/`: the CodeCanyon main product image: 590x300 (JPG to upload, PNG copy) and a 1770x900 PNG.
-- `overview/`: the same slides as web-optimised JPG (1848 px wide, 14 MB in all, against 74 MB of PNG), for the product
+- `overview/`: the same slides as web-optimised JPG (1848 px wide, 15 MB in all, against 76 MB of PNG), for the product
   overview page on CodeCanyon and the WRTeam marketplace. Slides 68 (feedback, with a 5-star score) and 69 (licence
   comparison) are left out of it: a marketplace page can't show a score the item hasn't earned, and each marketplace
-  states its own licence terms. Link them by their raw link, for example
+  states its own licence terms. CodeCanyon shows each slide 616 px wide, a third of its size, so the deck's text is
+  sized for that: a slide with twelve features in one picture became two (04 and 04b, 63 and 63b), so each card's
+  words stay readable. Link them by their raw link, for example
   `https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/overview/01-hero.jpg`. Not through jsDelivr:
   it refuses repositories over 50 MB, and this one is larger, so its links fail with 403.
 - `header/`: the top of that overview page, as PNG strips: `links-1` to `links-4` (Get Support, Documentation,
@@ -33,6 +35,7 @@ https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/slides/0
 | 02 | By the numbers | [02-by-the-numbers.png](https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/slides/02-by-the-numbers.png) |
 | 03 | Product ecosystem | [03-product-ecosystem.png](https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/slides/03-product-ecosystem.png) |
 | 04 | Everything in one platform | [04-everything-in-one-platform.png](https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/slides/04-everything-in-one-platform.png) |
+| 04b | Built to run your business | [04b-built-to-run-your-business.png](https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/slides/04b-built-to-run-your-business.png) |
 | 05 | Why choose | [05-why-choose.png](https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/slides/05-why-choose.png) |
 | 06 | Intro website | [06-intro-website.png](https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/slides/06-intro-website.png) |
 | 07 | Website | [07-website.png](https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/slides/07-website.png) |
@@ -92,6 +95,7 @@ https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/slides/0
 | 61 | Ai episode editor | [61-ai-episode-editor.png](https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/slides/61-ai-episode-editor.png) |
 | 62 | Ai costs | [62-ai-costs.png](https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/slides/62-ai-costs.png) |
 | 63 | Integrations | [63-integrations.png](https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/slides/63-integrations.png) |
+| 63b | More integrations | [63b-more-integrations.png](https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/slides/63b-more-integrations.png) |
 | 64 | Tech stack | [64-tech-stack.png](https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/slides/64-tech-stack.png) |
 | 65 | Light and dark | [65-light-and-dark.png](https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/slides/65-light-and-dark.png) |
 | 66 | We provide all this | [66-we-provide-all-this.png](https://raw.githubusercontent.com/Bhavik-Wrteam-hub/eDrama-assets-/main/slides/66-we-provide-all-this.png) |
